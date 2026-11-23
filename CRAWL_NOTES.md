@@ -151,3 +151,23 @@ Also searched (weak / nothing added):
 - Denny's and other chains — skipped.
 
 Rotation note for next week: avoid Savannah/Santa Fe/St. Pete; fallbacks Bonita Springs/Estero FL, Hot Springs Village AR, Rancho Mirage/Palm Desert CA, Tucson, Mesa, Daytona Beach.
+
+## 2026-11-23 (Mon) — Grok Bot weekly crawl
+Commit: `9c3c4fa` · Netlify deploy: `6b0467ae9a68aef14a6c4ed7` (prod https://seniorpal.help-pal-apps.com; via Netlify connector)
+Cities focused / covered this run:
+- Prescott, AZ (`prescott-az`) — Sharlot Hall Museum (65+ $15 vs $17), Museum of Indigenous People (55+ $8 vs $10)
+- Palm Springs, CA (`palm-springs-ca`) — Palm Springs Air Museum (65+ $24 vs $26), Aerial Tramway (65+ $33.95 vs $36.95 online), Palm Springs Art Museum (62+ $23 vs $25; free Thu 5–8 pm)
+- Tucson, AZ (`tucson-az`) — Tohono Chul (62+ $15 vs $20), Tucson Botanical Gardens (62+ $18 vs $20), Pima Air & Space (65+ $19.75 vs $22.50)
+
+Also searched (weak / nothing added):
+- Prescott Family Diner — "Senior Citizen Meals $8.99" only on SinglePlatform menu, no age. Skipped.
+- WZ Asian Buffet (Prescott) — senior buffet price on ordering page, no age. Skipped.
+- Phippen Museum (Prescott) — "Seniors $10 vs $12" but no age cutoff. Skipped.
+- Antelope Hills Golf (Prescott) — senior rate Mon–Thu after 11:30 am ($45 riding) but no age stated. Skipped.
+- The Loft Cinema (Tucson) — 65+ $8.50 only in press; official ticket page shows no prices. Skipped.
+- Camelot Theatres / Palm Springs Cultural Center — no senior ticket tier. Elks Theatre Prescott — none.
+- Tucson City Golf — senior rates on booking tool, no age on FAQ. Skipped.
+- Palm Springs restaurants — only national chains (IHOP, Del Taco) or hearsay. Skipped.
+- Held for later: Arizona-Sonora Desert Museum (65+ $2 off $29.95, desertmuseum.org/visit).
+
+Rotation note for next week: avoid Prescott/Palm Springs/Tucson; fallbacks Naples FL, Bonita Springs/Estero, Rancho Mirage/Palm Desert CA, Mesa, Daytona Beach, Sedona-adjacent Cottonwood.
