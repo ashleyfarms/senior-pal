@@ -171,3 +171,21 @@ Also searched (weak / nothing added):
 - Held for later: Arizona-Sonora Desert Museum (65+ $2 off $29.95, desertmuseum.org/visit).
 
 Rotation note for next week: avoid Prescott/Palm Springs/Tucson; fallbacks Naples FL, Bonita Springs/Estero, Rancho Mirage/Palm Desert CA, Mesa, Daytona Beach, Sedona-adjacent Cottonwood.
+
+## 2026-11-30 (Mon) — Grok Bot weekly crawl
+Commit: `e9bf644` · Netlify deploy: `6b0da4072eb0033f2cc07914` (prod https://seniorpal.help-pal-apps.com; box git push worked; deployed via Netlify connector). Site now 151 listings.
+Cities focused / covered this run:
+- Naples, FL (`naples-fl`) — Collier Senior Center–Golden Gate hot lunch (60+ Collier residents, free, Mon–Fri noon, reservation), Collier Area Transit reduced fare (65+ $1 vs $2)
+- Seattle, WA (`seattle-wa`, Age Friendly Seattle directory Sep 2026) — Greenwood True Value Hardware (60+ 10%, no card), Karibu Barber Shop (60+ Gold/FLASH 10% Mondays), Courtesy Tire West Seattle (60+ 10% labor/tires, no card), Taproot Theatre (Gold/FLASH 25% off up to 2 mainstage tickets)
+- Daytona Beach, FL (`daytona-beach-fl`, first entries) — Marine Science Center Ponce Inlet (50+ $7 vs $8), Votran reduced fare (65+ $1 vs $2), Daytona Tortugas (55+ discounted reserved/GA tickets + Silver Sluggers)
+
+Also searched (weak / nothing added):
+- Naples Botanical Garden, Baker Museum (Artis—Naples), CMON, Rookery Bay ELC, Corkscrew Swamp (official page), Historic Palm Cottage, Naples Players — no senior tier.
+- Naples Zoo 65+ $25.95 vs $26.95 — only $1 off; skipped. Compass Hotel by Margaritaville Naples "55 and Fabulous" — 55+ but no amount stated; skipped.
+- Naples golf — no public senior rates published. Naples early-bird menus (Bellini, Michelbob's, Shabo's) — not age-based.
+- Ponce Inlet Lighthouse — explicitly no senior discount. Halifax Historical Museum — no senior admission (only 65+ membership $30 vs $35). Cici & Hyatt Brown Museum (MOAS) — closed to daily visitors.
+- Daytona Aquarium & Rainforest — official FAQ says senior discount exists but no age/price; 65+ $1 off only in 2024 CVB release. Skipped.
+- IHOP/Perkins and other chains — skipped.
+- Held from Seattle directory for later: MOHAI (65+ $20), Nordic Museum (Gold 50% off), Wing Luke (60+), Othello Station Pharmacy (Gold 5% OTC), Franks Barbershop ($2 off), Canton Wonton House (Tue 10%).
+
+Rotation note for next week: avoid Naples/Seattle/Daytona; fallbacks Bonita Springs/Estero FL, Rancho Mirage/Palm Desert CA, Mesa AZ, Hot Springs Village AR.
