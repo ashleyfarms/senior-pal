@@ -191,7 +191,7 @@ Also searched (weak / nothing added):
 Rotation note for next week: avoid Naples/Seattle/Daytona; fallbacks Bonita Springs/Estero FL, Rancho Mirage/Palm Desert CA, Mesa AZ, Hot Springs Village AR.
 
 ## 2026-12-07 (Mon) — Grok Bot weekly crawl
-Site now 163 listings (+12).
+Commit: `4f0237b` · Netlify deploy: `6b16ddbc871646c5b4100548` (prod https://seniorpal.help-pal-apps.com; box git push + netlify CLI). Site now 163 listings (+12), verified live.
 Cities focused / covered this run (all first entries for these cities):
 - Albuquerque, NM (`albuquerque-nm`) — Indian Pueblo Cultural Center (62+ $8 vs $12/$15), Albuquerque Museum (65+ $4 vs $6; Casa San Ysidro 65+ $5 vs $6), Sandia Peak Tramway (62+ $30 vs $35 round trip), True Barbershop / Hadi (65+ senior cut $20 vs $30, Booksy)
 - Charleston, SC (`charleston-sc`) — Gibbes Museum of Art (65+ $14 vs $20), Patriots Point, Mt Pleasant (62+ $25 vs $28 online), Daniel Island Barber Shop (65+ $20 cut vs $27), CARTA senior fare (55+ $1 vs $2; free-ride day Dec 18 2026)
