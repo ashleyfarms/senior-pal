@@ -189,3 +189,22 @@ Also searched (weak / nothing added):
 - Held from Seattle directory for later: MOHAI (65+ $20), Nordic Museum (Gold 50% off), Wing Luke (60+), Othello Station Pharmacy (Gold 5% OTC), Franks Barbershop ($2 off), Canton Wonton House (Tue 10%).
 
 Rotation note for next week: avoid Naples/Seattle/Daytona; fallbacks Bonita Springs/Estero FL, Rancho Mirage/Palm Desert CA, Mesa AZ, Hot Springs Village AR.
+
+## 2026-12-07 (Mon) — Grok Bot weekly crawl
+Site now 163 listings (+12).
+Cities focused / covered this run (all first entries for these cities):
+- Albuquerque, NM (`albuquerque-nm`) — Indian Pueblo Cultural Center (62+ $8 vs $12/$15), Albuquerque Museum (65+ $4 vs $6; Casa San Ysidro 65+ $5 vs $6), Sandia Peak Tramway (62+ $30 vs $35 round trip), True Barbershop / Hadi (65+ senior cut $20 vs $30, Booksy)
+- Charleston, SC (`charleston-sc`) — Gibbes Museum of Art (65+ $14 vs $20), Patriots Point, Mt Pleasant (62+ $25 vs $28 online), Daniel Island Barber Shop (65+ $20 cut vs $27), CARTA senior fare (55+ $1 vs $2; free-ride day Dec 18 2026)
+- San Antonio, TX (`san-antonio-tx`) — San Antonio Museum of Art (65+ $19 vs $24), McNay Art Museum (65+ $18 vs $23), VIA reduced fare (62+ $0.65 vs $1.30; 25¢ weekdays 9–3; free Sat–Sun), Next Level Barbershop (65+ $30 vs $35)
+
+Also searched (weak / nothing added):
+- DeWese's Tip Top Cafe (San Antonio) — official page says "Senior Citizen/Veteran Discount 15% Sunday only" but no age. Skipped (strong candidate if age confirmed by phone 210-732-0191).
+- Rehm's Nursery (Albuquerque) — official site lists "Senior Discount Day (cash only) every Wednesday" but no age or amount. Skipped.
+- Loyola's Family Restaurant (ABQ) — 55+ seniors & kids menu only via route66roadmap.com, no prices/official confirmation. Fiesta's (ABQ) junior/senior menu — no age. Joe's Pasta House senior menu — no age. Skipped.
+- Duran Central Pharmacy / Jimmy's Cafe (ABQ) — senior discount only on aggregator listings. Skipped.
+- Witte Museum (San Antonio) — 65+ $16 vs $17, only $1 off. Skipped. Charleston Museum — no senior price published.
+- ABQ RIDE — fare-free for everyone, no senior-specific deal. IHOP and other chains skipped.
+- Held for later: New Mexico Museum of Natural History & Science (60+ $12 vs $14 non-res, $7 vs $8 NM res).
+- Still held from earlier runs: Seattle MOHAI/Nordic/Wing Luke/Othello Station Pharmacy/Franks Barbershop/Canton Wonton; Arizona-Sonora Desert Museum; Savannah Telfair/SCAD/Andrew Low; St Pete FL Holocaust Museum/MFA; Santa Fe MIAC/O'Keeffe.
+
+Rotation note for next week: avoid Albuquerque/Charleston SC/San Antonio; fallbacks Fort Lauderdale/Boca Raton, Clearwater, Las Vegas/Henderson, Memphis (has 3), Mesa AZ, Rancho Mirage/Palm Desert.
