@@ -208,3 +208,26 @@ Also searched (weak / nothing added):
 - Still held from earlier runs: Seattle MOHAI/Nordic/Wing Luke/Othello Station Pharmacy/Franks Barbershop/Canton Wonton; Arizona-Sonora Desert Museum; Savannah Telfair/SCAD/Andrew Low; St Pete FL Holocaust Museum/MFA; Santa Fe MIAC/O'Keeffe.
 
 Rotation note for next week: avoid Albuquerque/Charleston SC/San Antonio; fallbacks Fort Lauderdale/Boca Raton, Clearwater, Las Vegas/Henderson, Memphis (has 3), Mesa AZ, Rancho Mirage/Palm Desert.
+
+## 2026-12-14 (Mon) — Grok Bot weekly crawl
+Commit: `644ce6a` · Netlify deploy: `6b2017fe3298aaefda0096f9` (prod https://seniorpal.help-pal-apps.com; box git push + netlify CLI). Site now 173 listings (+10), verified live.
+Cities focused / covered this run:
+- Myrtle Beach, SC (`myrtle-beach-sc`) — Myrtle Beach Art Museum (65+ $5 vs $8), Brookgreen Gardens, Murrells Inlet (65+ $23 vs $25, 7-day ticket)
+- Asheville, NC (`asheville-nc`) — ART bus discount fare (65+ $0.50 vs $1.00, half-price passes), Asheville Municipal Golf Course Senior Pass (60+ $1,560 vs $2,090 resident / $1,720 vs $2,500 non-res, 2027 season)
+- The Villages, FL (`the-villages-fl`) — The Villages Entertainment resident $5 off (Savannah Center/The Tracy; shows on sale on/after Dec 9 2026)
+- Sarasota, FL substitute (`sarasota-fl`) — The Ringling (65+ $30 vs $33), Breeze Transit (65–79 $0.75 vs $1.50; 80+ free)
+- Held items added: MOHAI Seattle (65+ $20 vs $25), Wing Luke Museum (62+ $22.95 vs $25.95), Arizona-Sonora Desert Museum (65+ $2 off $29.95)
+
+Also searched (weak / nothing added):
+- Thomas Wolfe Memorial (Asheville) — 65+ $7 vs $8, only $1 off. Skipped.
+- Asheville Tourists — senior $1 off, no age. Asheville Community Theatre — no senior tier on box-office page. AMOS — no senior price.
+- Coast RTA (Myrtle Beach) — all fares $1, no senior fare. Skipped.
+- Myrtle Waves — 55+ $44.99 vs $49.99 online, but park closed until 2027. Held for later (re-check in spring).
+- Carolina Opry / Alabama Theatre — "senior pricing on select shows" only via third-party blog. Skipped.
+- Uncle Donald's Farm (Lady Lake) — 60+ rate only on Visiting Angels blog; official site stale (2020). Skipped.
+- "VIP Rialto Cinemas" senior 55+ — turned out to be Macomb, IL, not The Villages. Skipped.
+- Villages POA discount partner page — no listings published. Fruitland Park Gardenia Center senior social — no age/price.
+- Asheville barbers — no senior price on any booking page found. Denny's/IHOP/other chains — skipped.
+- Still held: Nordic Museum (Gold Card 50%), NM Museum of Natural History (page didn't show prices this run), Savannah Telfair/SCAD/Andrew Low, St Pete FL Holocaust Museum/MFA, Santa Fe MIAC/O'Keeffe, Seattle Othello Station Pharmacy/Franks Barbershop/Canton Wonton.
+
+Rotation note for next week: avoid Myrtle Beach/Asheville/The Villages/Sarasota; fallbacks Hilton Head SC, Hot Springs AR, Fort Lauderdale/Boca Raton, Clearwater, Las Vegas/Henderson, Mesa AZ.
